@@ -24,7 +24,7 @@ English | [简体中文](./README.zh-CN.md)
 
 ## Install
 
-Requires dsh `>= 0.1.1-rc.2 < 0.3.0` (tested on 0.2.1-rc.3).
+Requires dsh `>= 0.1.1-rc.2 < 0.4.0` (tested on 0.2.1-rc.3, checked on 0.3.0-rc.4).
 
 From GitHub (the built `lib/` is committed, so nothing is compiled on your machine):
 

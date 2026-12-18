@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-18
+
+- Supported DSH versions are declared in `engines.dsh` (`>=0.1.1-rc.2 <0.4.0-0`), the field DSH checks. The range used to sit under `dsh.engines`, which DSH does not read, so it had no effect. Checked against DSH 0.3.0-rc.4: the plugin loads and its DSH APIs are unchanged.
+
 ## 0.1.1 — 2026-11-02
 
 - Attribution: added NOTICE and README credits for [dsh-prompt-enhance](https://github.com/rongxingda/dsh-prompt-enhance) by rongxingda, which this plugin is based on, as the Apache-2.0 license requires. No code changes.
